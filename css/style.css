@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+*{
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    align-content: center;
+
+}
+body{ 
+    width: 80%;
+    margin: auto;
+    background-color: rgb(203, 203, 239);
+}  
+header{
+    background-color: rgb(186, 186, 237);
+    margin-top: 1rem;
+    margin-bottom: 1rem; 
+    padding: 0.rem;
+    width: 100%;
+}
+#nav{
+    display: flex;
+    justify-content: center;
+}
+#nav a{
+    color: rgb(0, 44, 114);
+    padding: 0.2rem;
+    border-bottom: solid 1px rgb(48, 15, 217);
+}
+#nav a:hover{
+    color: rgb(0, 0, 5);
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+#sobre{
+
+    text-align: center;
+    display: flex;
+}
+.img{
+    padding: 0.5rem 0;
+    width: 30%;
+}
+img{
+    width: 8rem;
+    border-radius: 100px;
+    border: solid;
+}
+#formacao{
+    margin: 1rem 0;
+    display: flex;
+
+}
+.descricao{
+    width: 70%;
+    padding-left: 0.8rem;
+}
+.descricao p{
+    text-align: left;
+}
+.formacao{
+    padding: 1rem;
+    width: 50%;
+
+}
+.idiomas{
+    width: 50%;
+    border-left: solid;
+    padding-left: 1.3rem;
+}
+.idiomas h3{
+    text-align: center;
+}
+#portfolio{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card-projetos{
+    display: flex;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0.5rem;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+    width: 50%;
+    border: solid;
+}
+.card:hover{
+    scale: 0.98;
+    box-shadow: 0px 8px 26px 0px rgba(48, 29, 168, 0.645);
+    border: solid cadetblue;
+}   
+.card p{
+    margin: 0.5rem 0;
+    padding: 0.5rem 0;
+
+}
+.card button{
+    width: 80%;
+    padding: 0.4rem 0;
+}
+#contato{
+    display: flex;
+    margin: 0.8rem 0;
+}
+#links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+#email{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 0.6rem;
+}
+
+#form-email{
+    width: 50%;
+}
+#form-msg{
+    height: 150px;
+    width: 100%;
+}
+footer{
+
+    text-align: center;
+}
